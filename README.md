@@ -1,6 +1,6 @@
 # <sup>1</sup> References
 
-* ASTM International. (2024). Standard test method for kinematic viscosity of transparent and opaque liquids (and
+* ASTM International. (2024). Standard test method for kinematic viscosity of transparent and opaque liquids (and <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;calculation of dynamic viscosity) (ASTM Standard No. D445-24). ASTM International. https://www.astm.org/d0445-24.html
 
 * Miandad, R., Barakat, M. A., Aburiazaiza, A. S., Rehan, M., & Nizami, A. S. (2016). Catalytic pyrolysis of plastic waste: A review. <br>
