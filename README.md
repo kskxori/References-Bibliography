@@ -1,16 +1,19 @@
 # <sup>1</sup> References
 
-* ### (Example of Edit Cite)
+* ASTM International. (2024). Standard test method for kinematic viscosity of transparent and opaque liquids (and calculation of dynamic viscosity) (ASTM Standard No. D445-24). ASTM International. https://www.astm.org/d0445-24.html
 
-* ### Geyer, R., Jambeck, J. R., & Law, K. L. (2017). Production, use, and fate of all plastics ever made. *Science Advances*, *3*(7), e1700782. https://doi.org/10.1126/sciadv.1700782](https://doi.org/10.1126/ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sciadv.1700782
+* Miandad, R., Barakat, M. A., Aburiazaiza, A. S., Rehan, M., & Nizami, A. S. (2016). Catalytic pyrolysis of plastic waste: A review. Process Safety and Environmental Protection, 102, 822–838. https://doi.org/10.1016/j.psep.2016.06.022
 
-### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
-* ### (Second Example)
+* Pumpuang, A., Klinkaew, N., Wathakit, K., Sukhom, A., & Sukjit, E. (2024). The influence of plastic pyrolysis oil on fuel lubricity and diesel engine performance. RSC Advances, 14(14), 10070–10087. https://doi.org/10.1039/d3ra08150h
 
-* Smith, J. D., Reyes, M. L., & Tan, K. W. (2023). Catalytic and thermal pyrolysis of high-density polyethylene: Product distribution and
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;fuel properties. *Journal of Analytical and Applied Pyrolysis*, *170*(4), 105892 https://doi.org/10.1016/j.jaap.2023.105892.
+*Wijianto, & Hayatullah, W. (2024). Utilization of PP plastic waste for fuel oil production through pyrolysis process with rice husk briquette burning gasification. Engineering Proceedings, 63(1), Article 22. https://doi.org/10.3390/engproc2024063022
 
+* United Nations. (2015). Transforming our world: The 2030 Agenda for Sustainable Development (A/RES/70/1). United Nations General Assembly. https://sdgs.un.org/2030agenda
 
+* Quispe, I., Navia, R., & Kahhat, R. (2017). Energy potential from rice husk through direct combustion and fast pyrolysis: A review. Waste Management, 59, 200–210. https://doi.org/10.1016/j.wasman.2016.10.001
+  
+
+fuel properties. *Journal of Analytical and Applied Pyrolysis*, *170*(4), 105892 https://doi.org/10.1016/j.jaap.2023.105892.
 
 
 # <sub>2</sub> Bibliography
