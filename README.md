@@ -9,14 +9,15 @@
 * Pumpuang, A., Klinkaew, N., Wathakit, K., Sukhom, A., & Sukjit, E. (2024). The influence of plastic pyrolysis oil on fuel lubricity and <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;diesel engine performance. RSC Advances, 14(14), 10070–10087. https://doi.org/10.1039/d3ra08150h
 
-*Wijianto, & Hayatullah, W. (2024). Utilization of PP plastic waste for fuel oil production through pyrolysis process with rice husk briquette burning gasification. Engineering Proceedings, 63(1), Article 22. https://doi.org/10.3390/engproc2024063022
+* Wijianto, & Hayatullah, W. (2024). Utilization of PP plastic waste for fuel oil production through pyrolysis process with <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;rice husk briquette burning gasification. Engineering Proceedings, 63(1), Article 22. https://doi.org/10.3390/engproc2024063022
 
-* United Nations. (2015). Transforming our world: The 2030 Agenda for Sustainable Development (A/RES/70/1). United Nations General Assembly. https://sdgs.un.org/2030agenda
+* United Nations. (2015). Transforming our world: The 2030 Agenda for Sustainable Development (A/RES/70/1). United Nations <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;General Assembly. https://sdgs.un.org/2030agenda
 
-* Quispe, I., Navia, R., & Kahhat, R. (2017). Energy potential from rice husk through direct combustion and fast pyrolysis: A review. Waste Management, 59, 200–210. https://doi.org/10.1016/j.wasman.2016.10.001
+* Quispe, I., Navia, R., & Kahhat, R. (2017). Energy potential from rice husk through direct combustion and fast pyrolysis: A review. <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Waste Management, 59, 200–210. https://doi.org/10.1016/j.wasman.2016.10.001
   
-
-fuel properties. *Journal of Analytical and Applied Pyrolysis*, *170*(4), 105892 https://doi.org/10.1016/j.jaap.2023.105892.
 
 
 # <sub>2</sub> Bibliography
