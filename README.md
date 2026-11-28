@@ -10,7 +10,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;diesel engine performance. RSC Advances, 14(14), 10070–10087. https://doi.org/10.1039/d3ra08150h
 
 * Wijianto, & Hayatullah, W. (2024). Utilization of PP plastic waste for fuel oil production through pyrolysis process with <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;rice husk briquette burning gasification. Engineering Proceedings, 63(1), Article 22. https://doi.org/10.3390/engproc2024063022
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;rice husk briquette burning gasification. Engineering Proceedings, 63(1), Article 22. https://doi.org/10.3390/&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbspengproc2024063022
 
 * United Nations. (2015). Transforming our world: The 2030 Agenda for Sustainable Development (A/RES/70/1). United Nations <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;General Assembly. https://sdgs.un.org/2030agenda
