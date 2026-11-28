@@ -6,7 +6,8 @@
 * Miandad, R., Barakat, M. A., Aburiazaiza, A. S., Rehan, M., & Nizami, A. S. (2016). Catalytic pyrolysis of plastic waste: A review. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Process Safety and Environmental Protection, 102, 822–838. https://doi.org/10.1016/j.psep.2016.06.022
 
-* Pumpuang, A., Klinkaew, N., Wathakit, K., Sukhom, A., & Sukjit, E. (2024). The influence of plastic pyrolysis oil on fuel lubricity and diesel engine performance. RSC Advances, 14(14), 10070–10087. https://doi.org/10.1039/d3ra08150h
+* Pumpuang, A., Klinkaew, N., Wathakit, K., Sukhom, A., & Sukjit, E. (2024). The influence of plastic pyrolysis oil on fuel lubricity and <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;diesel engine performance. RSC Advances, 14(14), 10070–10087. https://doi.org/10.1039/d3ra08150h
 
 *Wijianto, & Hayatullah, W. (2024). Utilization of PP plastic waste for fuel oil production through pyrolysis process with rice husk briquette burning gasification. Engineering Proceedings, 63(1), Article 22. https://doi.org/10.3390/engproc2024063022
 
