@@ -2,9 +2,9 @@
 
 * ### (Example of Edit Cite)
 
-* ### Geyer, R., Jambeck, J. R., & Law, K. L. (2017). Production, use, and fate of all plastics ever made. *Science Advances*, *3*(7), e1700782. <br>
-### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; https://doi.org/10.1126/sciadv.1700782](https://doi.org/10.1126/sciadv.1700782
+* ### Geyer, R., Jambeck, J. R., & Law, K. L. (2017). Production, use, and fate of all plastics ever made. *Science Advances*, *3*(7), e1700782. https://doi.org/10.1126/sciadv.1700782](https://doi.org/10.1126/sciadv.1700782
 
+### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
 * ### (Second Example)
 
 * Smith, J. D., Reyes, M. L., & Tan, K. W. (2023). Catalytic and thermal pyrolysis of high-density polyethylene: Product distribution and
