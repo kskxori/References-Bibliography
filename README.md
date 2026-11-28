@@ -3,7 +3,8 @@
 * ASTM International. (2024). Standard test method for kinematic viscosity of transparent and opaque liquids (and calculation <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;of dynamic viscosity) (ASTM Standard No. D445-24). ASTM International. https://www.astm.org/d0445-24.html
 
-* Miandad, R., Barakat, M. A., Aburiazaiza, A. S., Rehan, M., & Nizami, A. S. (2016). Catalytic pyrolysis of plastic waste: A review. Process Safety and Environmental Protection, 102, 822–838. https://doi.org/10.1016/j.psep.2016.06.022
+* Miandad, R., Barakat, M. A., Aburiazaiza, A. S., Rehan, M., & Nizami, A. S. (2016). Catalytic pyrolysis of plastic waste: A review. <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Process Safety and Environmental Protection, 102, 822–838. https://doi.org/10.1016/j.psep.2016.06.022
 
 * Pumpuang, A., Klinkaew, N., Wathakit, K., Sukhom, A., & Sukjit, E. (2024). The influence of plastic pyrolysis oil on fuel lubricity and diesel engine performance. RSC Advances, 14(14), 10070–10087. https://doi.org/10.1039/d3ra08150h
 
