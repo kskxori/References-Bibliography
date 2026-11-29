@@ -1,7 +1,7 @@
 # <sup>1</sup> References
 
-* ASTM International. (2024). Standard test method for kinematic <br> 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;viscosity of transparent and opaque liquids (and <br>
+* ASTM International. (2024). Standard test<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; method for kinematic viscosity of transparent and opaque liquids (and <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;calculation of dynamic viscosity) (ASTM Standard <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No. D445-24). ASTM International. https://www.astm.org/d0445-24.html
 
