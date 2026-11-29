@@ -11,7 +11,7 @@
 
 * Wijianto, & Hayatullah, W. (2024). Utilization of PP plastic waste for fuel oil production through pyrolysis process with <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;rice husk briquette burning gasification. Engineering Proceedings, 63(1), Article 22. <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; https://doi.org/10.3390/&nbspengproc2024063022
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://doi.org/10.3390/&nbspengproc2024063022
 
 * United Nations. (2015). Transforming our world: The 2030 Agenda for Sustainable Development (A/RES/70/1). United Nations <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;General Assembly. https://sdgs.un.org/2030agenda
