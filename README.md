@@ -1,23 +1,42 @@
 # <sup>1</sup> References
 
-ASTM International. (2024). *Standard*<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*test method for kinematic*<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*viscosity of transparent*<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*and opaque liquids (and*<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*calculation of dynamic*<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*viscosity)* (ASTM Standard<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No. D445-24).<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[https://www.astm.org/](https://www.astm.org/d0445-24.html)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[d0445-24.html](https://www.astm.org/d0445-24.html)
+<div>ASTM International. (2024). <em>Standard</em></div>
+<dl>
+  <dd><em>test method for kinematic viscosity of transparent and opaque liquids (and calculation of dynamic viscosity)</em> (ASTM Standard No. D445-24). <a href="https://www.astm.org/d0445-24.html">https://www.astm.org/d0445-24.html</a></dd>
+</dl>
 
-Miandad, R., Barakat, M. A.,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aburiazaiza, A. S., Rehan,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;M., &amp; Nizami, A. S. (2016).<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Catalytic pyrolysis of plastic<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;waste: A review. *Process*<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Safety and Environmental*<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Protection*, *102*, 822–838.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[https://doi.org/10.1016/](https://doi.org/10.1016/j.psep.2016.06.022)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[j.psep.2016.06.022](https://doi.org/10.1016/j.psep.2016.06.022)
+<div>Miandad, R., Barakat, M. A., Aburiazaiza,</div>
+<dl>
+  <dd>A. S., Rehan, M., &amp; Nizami, A. S. (2016). Catalytic pyrolysis of plastic waste: A review. <em>Process Safety and Environmental Protection</em>, <em>102</em>, 822–838. <a href="https://doi.org/10.1016/j.psep.2016.06.022">https://doi.org/10.1016/j.psep.2016.06.022</a></dd>
+</dl>
 
-Pumpuang, A., Klinkaew, N.,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Wathakit, K., Sukhom, A., &amp;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sukjit, E. (2024). The<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;influence of plastic pyrolysis<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;oil on fuel lubricity and<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;diesel engine performance.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*RSC Advances*, *14*(14),<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10070–10087.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[https://doi.org/10.1039/](https://doi.org/10.1039/d3ra08150h)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[d3ra08150h](https://doi.org/10.1039/d3ra08150h)
+<div>Pumpuang, A., Klinkaew, N., Wathakit,</div>
+<dl>
+  <dd>K., Sukhom, A., &amp; Sukjit, E. (2024). The influence of plastic pyrolysis oil on fuel lubricity and diesel engine performance. <em>RSC Advances</em>, <em>14</em>(14), 10070–10087. <a href="https://doi.org/10.1039/d3ra08150h">https://doi.org/10.1039/d3ra08150h</a></dd>
+</dl>
 
-Quispe, I., Navia, R., &amp; Kahhat,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;R. (2017). Energy potential<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;from rice husk through direct<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;combustion and fast pyrolysis:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A review. *Waste Management*,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*59*, 200–210.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[https://doi.org/10.1016/](https://doi.org/10.1016/j.wasman.2016.10.001)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[j.wasman.2016.10.001](https://doi.org/10.1016/j.wasman.2016.10.001)
+<div>Quispe, I., Navia, R., &amp; Kahhat, R.</div>
+<dl>
+  <dd>(2017). Energy potential from rice husk through direct combustion and fast pyrolysis: A review. <em>Waste Management</em>, <em>59</em>, 200–210. <a href="https://doi.org/10.1016/j.wasman.2016.10.001">https://doi.org/10.1016/j.wasman.2016.10.001</a></dd>
+</dl>
 
-United Nations. (2015). *Transforming*<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*our world: The 2030 Agenda*<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*for Sustainable Development*<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(A/RES/70/1). United Nations<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;General Assembly.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://sdgs.un.org/2030agenda
+<div>United Nations. (2015). <em>Transforming</em></div>
+<dl>
+  <dd><em>our world: The 2030 Agenda for Sustainable Development</em> (A/RES/70/1). United Nations General Assembly. <a href="https://sdgs.un.org/2030agenda">https://sdgs.un.org/2030agenda</a></dd>
+</dl>
 
-Wijianto, &amp; Hayatullah, W. (2024).<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Utilization of PP plastic<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;waste for fuel oil production<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;through pyrolysis process<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;with rice husk briquette<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;burning gasification.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Engineering Proceedings*,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*63*(1), Article 22.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[https://doi.org/10.3390/](https://doi.org/10.3390/engproc2024063022)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[engproc2024063022](https://doi.org/10.3390/engproc2024063022)
+<div>Wijianto, &amp; Hayatullah, W. (2024).</div>
+<dl>
+  <dd>Utilization of PP plastic waste for fuel oil production through pyrolysis process with rice husk briquette burning gasification. <em>Engineering Proceedings</em>, <em>63</em>(1), Article 22. <a href="https://doi.org/10.3390/engproc2024063022">https://doi.org/10.3390/engproc2024063022</a></dd>
+</dl>
 
 # <sub>2</sub> Bibliography
 
-- [https://www.un.org/](https://www.un.org/sustainabledevelopment/energy/)<br>[sustainabledevelopment/energy/](https://www.un.org/sustainabledevelopment/energy/)
-
-- [https://en.wikipedia.org/wiki/](https://en.wikipedia.org/wiki/Sustainable_Development_Goal_9)<br>[Sustainable_Development_Goal_9](https://en.wikipedia.org/wiki/Sustainable_Development_Goal_9)
-
-- [https://www.un.org/](https://www.un.org/sustainabledevelopment/sustainable-consumption-production/)<br>[sustainabledevelopment/](https://www.un.org/sustainabledevelopment/sustainable-consumption-production/)<br>[sustainable-consumption-production/](https://www.un.org/sustainabledevelopment/sustainable-consumption-production/)
-
-- [https://en.wikipedia.org/wiki/](https://en.wikipedia.org/wiki/Sustainable_Development_Goal_13)<br>[Sustainable_Development_Goal_13](https://en.wikipedia.org/wiki/Sustainable_Development_Goal_13)
+- **United Nations — Affordable and Clean Energy (SDG 7)**<br>
+  https://www.un.org/sustainabledevelopment/energy/
+- **Wikipedia — Sustainable Development Goal 9**<br>
+  https://en.wikipedia.org/wiki/Sustainable_Development_Goal_9
+- **United Nations — Responsible Consumption and Production (SDG 12)**<br>
+  https://www.un.org/sustainabledevelopment/sustainable-consumption-production/
+- **Wikipedia — Sustainable Development Goal 13**<br>
+  https://en.wikipedia.org/wiki/Sustainable_Development_Goal_13
