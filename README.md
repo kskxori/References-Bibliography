@@ -1,187 +1,23 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>References &amp; Bibliography</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --bg: #f4f6f8;
-      --surface: #ffffff;
-      --border: #dce2e8;
-      --text: #111827;
-      --muted: #4b5563;
-      --link: #0969da;
-    }
+# <sup>1</sup> References
 
-    * {
-      box-sizing: border-box;
-    }
+ASTM International. (2024). *Standard*<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*test method for kinematic*<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*viscosity of transparent*<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*and opaque liquids (and*<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*calculation of dynamic*<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*viscosity)* (ASTM Standard<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No. D445-24).<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[https://www.astm.org/](https://www.astm.org/d0445-24.html)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[d0445-24.html](https://www.astm.org/d0445-24.html)
 
-    body {
-      margin: 0;
-      padding: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      line-height: 1.6;
-    }
+Miandad, R., Barakat, M. A.,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aburiazaiza, A. S., Rehan,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;M., &amp; Nizami, A. S. (2016).<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Catalytic pyrolysis of plastic<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;waste: A review. *Process*<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Safety and Environmental*<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Protection*, *102*, 822–838.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[https://doi.org/10.1016/](https://doi.org/10.1016/j.psep.2016.06.022)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[j.psep.2016.06.022](https://doi.org/10.1016/j.psep.2016.06.022)
 
-    /* Standard phone (~375px): clean full-width layout with 16px side breathing room */
-    .page-shell {
-      width: 100%;
-      max-width: 375px;
-      margin: 0 auto;
-      padding: 1.5rem 1rem 2.5rem;
-      background: var(--surface);
-      min-height: 100vh;
-    }
+Pumpuang, A., Klinkaew, N.,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Wathakit, K., Sukhom, A., &amp;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sukjit, E. (2024). The<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;influence of plastic pyrolysis<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;oil on fuel lubricity and<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;diesel engine performance.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*RSC Advances*, *14*(14),<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10070–10087.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[https://doi.org/10.1039/](https://doi.org/10.1039/d3ra08150h)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[d3ra08150h](https://doi.org/10.1039/d3ra08150h)
 
-    /* Larger phones (400px+): visible outer edges framing the standard-phone reading column */
-    @media (min-width: 400px) {
-      body {
-        padding: 1rem 0.875rem;
-      }
-      .page-shell {
-        max-width: 380px;
-        min-height: auto;
-        border: 1px solid var(--border);
-        border-radius: 12px;
-        padding: 1.75rem 1.25rem 2.25rem;
-        box-shadow: 0 2px 10px rgba(17, 24, 39, 0.04);
-      }
-    }
+Quispe, I., Navia, R., &amp; Kahhat,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;R. (2017). Energy potential<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;from rice husk through direct<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;combustion and fast pyrolysis:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A review. *Waste Management*,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*59*, 200–210.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[https://doi.org/10.1016/](https://doi.org/10.1016/j.wasman.2016.10.001)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[j.wasman.2016.10.001](https://doi.org/10.1016/j.wasman.2016.10.001)
 
-    /* Tablets & laptops: comfortable editorial reading column with clear outer edges */
-    @media (min-width: 768px) {
-      body {
-        padding: 2.5rem 1.5rem;
-      }
-      .page-shell {
-        max-width: 720px;
-        padding: 2.5rem 2.75rem;
-      }
-    }
+United Nations. (2015). *Transforming*<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*our world: The 2030 Agenda*<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*for Sustainable Development*<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(A/RES/70/1). United Nations<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;General Assembly.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://sdgs.un.org/2030agenda
 
-    h1 {
-      font-size: 1.5rem;
-      font-weight: 700;
-      margin: 0 0 1.25rem;
-      padding-bottom: 0.45rem;
-      border-bottom: 1px solid var(--border);
-    }
+Wijianto, &amp; Hayatullah, W. (2024).<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Utilization of PP plastic<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;waste for fuel oil production<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;through pyrolysis process<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;with rice husk briquette<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;burning gasification.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Engineering Proceedings*,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*63*(1), Article 22.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[https://doi.org/10.3390/](https://doi.org/10.3390/engproc2024063022)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[engproc2024063022](https://doi.org/10.3390/engproc2024063022)
 
-    h1.section-two {
-      margin-top: 2.25rem;
-    }
+# <sub>2</sub> Bibliography
 
-    /* True APA hanging indent that scales smoothly on every screen width */
-    .reference-item {
-      margin: 0 0 1.15rem;
-      padding-left: 1.5rem;
-      text-indent: -1.5rem;
-      font-size: 0.9375rem;
-      font-weight: 400;
-      overflow-wrap: break-word;
-      word-break: normal;
-    }
+- [https://www.un.org/](https://www.un.org/sustainabledevelopment/energy/)<br>[sustainabledevelopment/energy/](https://www.un.org/sustainabledevelopment/energy/)
 
-    .reference-item a,
-    .bibliography-list a {
-      color: var(--link);
-      text-decoration: none;
-    }
+- [https://en.wikipedia.org/wiki/](https://en.wikipedia.org/wiki/Sustainable_Development_Goal_9)<br>[Sustainable_Development_Goal_9](https://en.wikipedia.org/wiki/Sustainable_Development_Goal_9)
 
-    .reference-item a:hover,
-    .bibliography-list a:hover {
-      text-decoration: underline;
-    }
+- [https://www.un.org/](https://www.un.org/sustainabledevelopment/sustainable-consumption-production/)<br>[sustainabledevelopment/](https://www.un.org/sustainabledevelopment/sustainable-consumption-production/)<br>[sustainable-consumption-production/](https://www.un.org/sustainabledevelopment/sustainable-consumption-production/)
 
-    .bibliography-list {
-      margin: 0;
-      padding-left: 1.25rem;
-      font-size: 0.9375rem;
-    }
-
-    .bibliography-list li {
-      margin-bottom: 0.85rem;
-      overflow-wrap: anywhere;
-    }
-
-    .bibliography-list .link-title {
-      display: block;
-      font-weight: 600;
-      color: var(--text);
-    }
-  </style>
-</head>
-<body>
-  <main class="page-shell">
-    <h1><sup>1</sup> References</h1>
-
-    <p class="reference-item">
-      ASTM International. (2024).
-      <em>Standard test method for kinematic viscosity of transparent and opaque liquids (and calculation of dynamic viscosity)</em>
-      (ASTM Standard No. D445-24).
-      <a href="https://www.astm.org/d0445-24.html">https://www.astm.org/d0445-24.html</a>
-    </p>
-
-    <p class="reference-item">
-      Miandad, R., Barakat, M. A., Aburiazaiza, A. S., Rehan, M., &amp; Nizami, A. S. (2016).
-      Catalytic pyrolysis of plastic waste: A review.
-      <em>Process Safety and Environmental Protection</em>, <em>102</em>, 822–838.
-      <a href="https://doi.org/10.1016/j.psep.2016.06.022">https://doi.org/10.1016/j.psep.2016.06.022</a>
-    </p>
-
-    <p class="reference-item">
-      Pumpuang, A., Klinkaew, N., Wathakit, K., Sukhom, A., &amp; Sukjit, E. (2024).
-      The influence of plastic pyrolysis oil on fuel lubricity and diesel engine performance.
-      <em>RSC Advances</em>, <em>14</em>(14), 10070–10087.
-      <a href="https://doi.org/10.1039/d3ra08150h">https://doi.org/10.1039/d3ra08150h</a>
-    </p>
-
-    <p class="reference-item">
-      Quispe, I., Navia, R., &amp; Kahhat, R. (2017).
-      Energy potential from rice husk through direct combustion and fast pyrolysis: A review.
-      <em>Waste Management</em>, <em>59</em>, 200–210.
-      <a href="https://doi.org/10.1016/j.wasman.2016.10.001">https://doi.org/10.1016/j.wasman.2016.10.001</a>
-    </p>
-
-    <p class="reference-item">
-      United Nations. (2015).
-      <em>Transforming our world: The 2030 Agenda for Sustainable Development</em> (A/RES/70/1).
-      United Nations General Assembly.
-      <a href="https://sdgs.un.org/2030agenda">https://sdgs.un.org/2030agenda</a>
-    </p>
-
-    <p class="reference-item">
-      Wijianto, &amp; Hayatullah, W. (2024).
-      Utilization of PP plastic waste for fuel oil production through pyrolysis process with rice husk briquette burning gasification.
-      <em>Engineering Proceedings</em>, <em>63</em>(1), Article 22.
-      <a href="https://doi.org/10.3390/engproc2024063022">https://doi.org/10.3390/engproc2024063022</a>
-    </p>
-
-    <h1 class="section-two"><sub>2</sub> Bibliography</h1>
-
-    <ul class="bibliography-list">
-      <li>
-        <span class="link-title">United Nations — Affordable and Clean Energy (SDG 7)</span>
-        <a href="https://www.un.org/sustainabledevelopment/energy/">https://www.un.org/sustainabledevelopment/energy/</a>
-      </li>
-      <li>
-        <span class="link-title">Wikipedia — Sustainable Development Goal 9</span>
-        <a href="https://en.wikipedia.org/wiki/Sustainable_Development_Goal_9">https://en.wikipedia.org/wiki/Sustainable_Development_Goal_9</a>
-      </li>
-      <li>
-        <span class="link-title">United Nations — Responsible Consumption and Production (SDG 12)</span>
-        <a href="https://www.un.org/sustainabledevelopment/sustainable-consumption-production/">https://www.un.org/sustainabledevelopment/sustainable-consumption-production/</a>
-      </li>
-      <li>
-        <span class="link-title">Wikipedia — Sustainable Development Goal 13</span>
-        <a href="https://en.wikipedia.org/wiki/Sustainable_Development_Goal_13">https://en.wikipedia.org/wiki/Sustainable_Development_Goal_13</a>
-      </li>
-    </ul>
-  </main>
-</body>
-</html>
+- [https://en.wikipedia.org/wiki/](https://en.wikipedia.org/wiki/Sustainable_Development_Goal_13)<br>[Sustainable_Development_Goal_13](https://en.wikipedia.org/wiki/Sustainable_Development_Goal_13)
